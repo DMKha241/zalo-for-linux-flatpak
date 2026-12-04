@@ -4,6 +4,7 @@ Name=Zalo
 Comment=Unofficial port of Zalo messaging application for Linux systems (Flatpak).
 Icon=net.vietnamlinuxfamily.zalo_for_linux
 Exec=zalo %U
+MimeType=x-scheme-handler/zalo;
 Terminal=false
 Categories=Network;
 StartupWMClass=net.vietnamlinuxfamily.zalo_for_linux

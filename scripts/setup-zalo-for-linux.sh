@@ -39,9 +39,10 @@ fs.writeFileSync("package.json", JSON.stringify(pkg, null, 2) + "\n");
 '
 
 ZALO_VERSION=$(sed -n 's/.*<release [^>]*version="\([0-9]\+\.[0-9]\+\.[0-9]\+\).*/\1/p' flatpak/net.vietnamlinuxfamily.zalo_for_linux.metainfo.xml | head -n 1)
+ELECTRON_VERSION=$(node -p "require('electron/package.json').version")
 
 npx electron-builder --linux dir \
-    -c.electronDist=$ELECTRON_CACHE/electron-v22.3.27-linux-${ELECTRON_ARCH}.zip \
+    -c.electronDist="$ELECTRON_CACHE/electron-v${ELECTRON_VERSION}-linux-${ELECTRON_ARCH}.zip" \
     --config.extraMetadata.version="$ZALO_VERSION"
 
 rm -f "dist/$ELECTRON_OUTPUT_DIR/resources/default_app.asar"

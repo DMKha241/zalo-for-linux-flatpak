@@ -29,7 +29,8 @@ finish-args:
     - --share=network
     - --share=ipc
     - --device=all # Camera
-    - --socket=x11 # Electron 22 need run with X11/Xwayland
+    - --socket=wayland
+    - --socket=fallback-x11
     - --socket=pulseaudio
     - --filesystem=xdg-download
     - --filesystem=xdg-pictures
