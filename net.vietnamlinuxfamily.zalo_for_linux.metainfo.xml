@@ -63,6 +63,41 @@
     </screenshots>
     
     <releases>
+    <release version="26.11.20.261204153003" date="2026-12-04">
+      <description>
+        <p>Update macOS source to 26.11.20</p>
+        <ul>
+            <li>fix(patches): resolve split lazy-login bundle in Zalo 26.11.20</li>
+            <li>fix(patches): update minifier-sensitive anchors for Zalo 26.11.20</li>
+            <li>fix(zcall): preserve arrow function parens in patch-zcall-native</li>
+            <li>upgrade electron to version 43</li>
+            <li>fix(apply-patches): run offline-startup after the bundle groups</li>
+            <li>fix(zcall): decrypt group media sent with srtpNoSeq</li>
+            <li>fix(zcall): send the group camera and screen share with the group SRTP key</li>
+            <li>fix(zcall): no transport-cc on group audio</li>
+            <li>fix(zcall): keep the self preview when a group call ends</li>
+            <li>fix(apply-patches): run the language transport patch after the bundle groups</li>
+            <li>fix(advanced-settings): prevent menu button from inheriting selected state</li>
+            <li>fix: use Electron 43 clipboard API for image paste instead of wl-paste/xclip and drag-drop simulation</li>
+            <li>fix: harden pasting-img patch against minifier and syntax variations</li>
+            <li>fix: make Linux titlebar and WCO patches idempotent and drop legacy migration checks</li>
+            <li>fix(titlebar): limit CSS patch to login settings button</li>
+            <li>feat: restore app-lock titlebar control and align lock-screen title</li>
+            <li>fix: sync WCO theme with Zalo’s native theme hook</li>
+            <li>fix: apply lock titlebar patch after WCO across JS and CSS</li>
+            <li>fix(zcall-audio): mix the group members instead of one shared jitter buffer</li>
+            <li>fix(zcall): name each invitee of our group call from the 12433 answer</li>
+            <li>change startupwmclass from Zalo to zalo</li>
+            <li>fix(advanced-settings): restore call audio page title</li>
+            <li>fix(advanced-settings): align screenshot delay mode labels</li>
+            <li>fix: restore Advanced Settings injection in AppImage</li>
+            <li>fix(titlebar): sync AppLock with WCO layout</li>
+            <li>fix(sync): enable Sync V2 natively and drop platform ID spoof</li>
+            <li>feat: support zalo:// deep links and zalo.me helper</li>
+            <li>fix(appimage): exit without the uruntime mount-reuse delay</li>
+        </ul>
+      </description>
+    </release>
     <release version="26.11.10.261128071001" date="2026-11-28">
       <description>
         <p>Update Windows source to 26.11.12</p>
