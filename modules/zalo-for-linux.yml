@@ -16,7 +16,7 @@ build-options:
 sources:
   - type: git
     url: https://github.com/VN-Linux-Family/zalo-for-linux.git
-    commit: 6ad941df806a39abe88ad9053e21dbff03175cc9
+    commit: a2fb7380f198ac180219f69e26c2bd103c0b2aa3
 
   # Node & cargo cache
   - ../sources/node_modules.json
@@ -52,10 +52,10 @@ sources:
 
   # Zalo macOS setup file
   - type: extra-data
-    url: https://res-download-pc.zadn.vn/mac/ZaloSetup-universal-26.11.10.dmg
-    sha256: eff7e9c887a1164ae078e919f950b5552ffc3d846f8a63bd12ce88171ba79092
-    size: 339743085
-    filename: ZaloSetup-universal-26.11.10.dmg
+    url: https://res-download-pc.zadn.vn/mac/ZaloSetup-universal-26.11.20.dmg
+    sha256: 718d5093a458721dfb0a6d46461eb02058fc239d4890c99a6902455b2d968f36
+    size: 405927059
+    filename: ZaloSetup-universal-26.11.20.dmg
 
   # Zalo Windows setup file (for ocr models)
   - type: extra-data
