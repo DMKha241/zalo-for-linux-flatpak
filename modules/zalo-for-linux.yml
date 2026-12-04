@@ -16,7 +16,7 @@ build-options:
 sources:
   - type: git
     url: https://github.com/VN-Linux-Family/zalo-for-linux.git
-    commit: a2fb7380f198ac180219f69e26c2bd103c0b2aa3
+    commit: a6902817a65834d6eb1bf41964f21839a578ae5b
 
   # Node & cargo cache
   - ../sources/node_modules.json
