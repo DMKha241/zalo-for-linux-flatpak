@@ -63,6 +63,27 @@
     </screenshots>
     
     <releases>
+    <release version="26.11.20.261207154557" date="2026-12-07">
+      <description>
+        <ul>
+            <li>feat(zcap): replace screenshot plugin with native zcap engine</li>
+            <li>feat(zcap): add native screenshot helper engine</li>
+            <li>feat: add screenshot delay support, remove xcap, fix switch screenshot mode</li>
+            <li>feat: load window icon</li>
+            <li>feat(zcap): add safe GPU fallback (OpenGL, software) and exit failed tasks</li>
+            <li>feat(zcap): display as ZaloCap and inherit parent icon</li>
+            <li>perf(zcap): force OpenGL and simplify deployed assets</li>
+            <li>refactor(ts): migrate sources to TypeScript with build-mirror output</li>
+            <li>style(ts): format code/docs with oxfmt and stabilize assertions</li>
+            <li>fix(startup): patch unpatched app bundles and fail fast on raw macOS tree</li>
+            <li>refactor(zcall): Rust ZCall backend and pipewire-client</li>
+            <li>fix(zadark): default integration root to repository, not build/</li>
+            <li>refactor(zcap): port overlay from GPUI to egui</li>
+            <li>refactor(zcap): rasterize annotation text with swash</li>
+            <li>fix: format Rust code</li>
+        </ul>
+      </description>
+    </release>
     <release version="26.11.20.261204153003" date="2026-12-04">
       <description>
         <p>Update macOS source to 26.11.20</p>
