@@ -22,7 +22,7 @@ find native -type f -name '*.node' -print0 |
     xargs -0 -r install -p -m0755 -t /app/lib/prebuilt --
 find native/addons -type f -name '*.js' -print0 |
     xargs -0 -r install -p -m0644 -t /app/lib/prebuilt --
-install -p -m0755 native/engines/zocr/target/release/zocr-host /app/lib/prebuilt/
+install -p -m0755 native/engines/*/target/release/* /app/lib/prebuilt/
 
 install -p -m0644 -t /app/lib/scripts/patches -- scripts/patches/*
 install -p -m0644 -t /app/lib/scripts/utils -- scripts/utils/*
